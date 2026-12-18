@@ -6,7 +6,7 @@ public Plugin myinfo =
 	name = "Fix Mapchange Crash",
 	author = "Ilusion9",
 	description = "Fix players crash on map change.",
-	version = "1.2.3",
+	version = "1.2.4",
 	url = "https://github.com/Ilusion9/"
 };
 
